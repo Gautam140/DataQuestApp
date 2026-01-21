@@ -40,3 +40,8 @@ Thumbs.db
 # Temporary
 tmp/
 coverage/
+
+# Documentation & Context
+Intructions for Hackathon (1).pdf
+PROJECT_CONTEXT.md
+solution_details.txt
