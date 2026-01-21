@@ -1,0 +1,23 @@
+Based on your profile and the "DataQuest" solution we designed, here are the details to fill out the registration form.
+
+**1. Name**
+Gautam Gupta
+
+**2. HRM ID**
+*(You will need to fill this in yourself, as I do not have access to your specific employee ID number.)*
+
+**3. Position**
+Trainee
+
+**4. High-level approach overview**
+I am building "DataQuest," an AI-powered RPG that gamifies the Databricks learning experience. Using Python (Streamlit) and the Gemini API, the solution acts as an automated "Dungeon Master" that generates infinite, unique coding challenges (PySpark/SQL) and datasets on the fly. This ensures continuous, non-repetitive practice. The AI also validates user code in real-time, providing narrative-driven feedback to maximize engagement and skill retention, solving the issue of passive learning.
+
+**5. Level of Automation in Your Solution**
+High
+*(Reasoning: The core content—questions, data, and validation—is 100% automated by AI rather than hardcoded.)*
+
+**6. I take ownership of all AI-generated or vibe-coded work in this submission**
+Yes
+
+**7. Any Suggestions**
+*(You can leave this blank, or write: "None at this time.")*
